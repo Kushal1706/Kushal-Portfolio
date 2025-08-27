@@ -36,7 +36,29 @@ export default function Projects() {
       liveUrl: "#",
       githubUrl: "#",
       featured: false
-    }
+    },
+    {
+      id: 4,
+      title: "Netflix - Clone",
+      description: "Developed a complete frontend of the netfix which is the streaming website",
+      image: "./Netflix.png",
+      category: "frontend",
+      technologies: ["HTML5", "CSS3", "JavaScript"],
+      liveUrl: "https://netflix-frontend-bay.vercel.app/",
+      githubUrl: "https://github.com/Kushal1706/Netflix_Frontend",
+      featured: true
+    },
+    {
+      id: 5,
+      title: "Spotify - Clone",
+      description: "Developed a complete frontend of the Spotify which is the music and podcast streaming website",
+      image: "./Spotify.png",
+      category: "frontend",
+      technologies: ["HTML5", "CSS3", "JavaScript"],
+      liveUrl: "https://github.com/Kushal1706/Spotify-Clone",
+      githubUrl: "https://github.com/Kushal1706/Spotify-Clone",
+      featured: true
+    },
   ];
 
   const filters = [
